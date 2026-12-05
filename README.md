@@ -6,28 +6,26 @@ AtliQ Mart is currently facing a problem where a few key customers did not exten
 
 The Supply Chain team decided to use a standard approach to measure the service level in which they will measure ‘on-time delivery (OT) %’, ‘In-full delivery (IF) %’ and OnTime in full (OTIF) % of the customer orders on a daily basis against the target service level set for each customer.
 
-## Finance Report :
 
-- **Project objective:** 
+## Data Model
 
-    **1.** Create Profit and Loss (P&L) reports by _[Fiscal Year](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Fiscal%20Year.pdf)_ & _[Months](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Months.pdf)_ 
-
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
-
-- **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
-
-- **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
-
-- **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
+<img width="752" height="522" alt="image" src="https://github.com/user-attachments/assets/8534be6d-7eea-40c7-87d1-c76ea4da555c" />
 
 
-## Technical & Soft Skills:
-- [x]	Proficiency in ETL methodology (Extract, Transform, Load).
-- [x]	Skills to generate a date table using Power Query.
-- [x]	Ability to derive fiscal months and quarters.
-- [x]	Establishing data model relationships with Power Pivot.
-- [x]	Proficiency in incorporating supplementary data into an existing data model.
-- [x]	Utilizing DAX to create calculated columns.
+
+## Some Major Insights
+ 
+   **1.** All the Key Metrics (OT%, IF%, OTIF%) are far behind the target.
+  
+   **2.** On an average, orders are delayed 0.42 days from the agreed date of delivery.
+
+   **3.** Ghee, curd and butter products are most delayed to deliver.
+
+   **4.** There is no noticeable improvements in any of the key metrics in the last few months.
+   
+   **5.** There is a huge gap in IF% for most of the customers. Is it because of less production?.
+   
+   **6.** Lotus Mart, Coolblue, Acclaimed stores have the highest orders as well as delayed the most to deliver the products on time.
 
 ## Soft Skills:
 - [x]	Refined understanding of Sales & Finance Reports
