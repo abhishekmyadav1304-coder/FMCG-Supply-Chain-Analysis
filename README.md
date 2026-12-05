@@ -26,9 +26,3 @@ The Supply Chain team decided to use a standard approach to measure the service 
    **5.** There is a huge gap in IF% for most of the customers. Is it because of less production?.
    
    **6.** Lotus Mart, Coolblue, Acclaimed stores have the highest orders as well as delayed the most to deliver the products on time.
-
-## Soft Skills:
-- [x]	Refined understanding of Sales & Finance Reports
-- [x]	Designing user-centric reports with empathy in mind.
-- [x]	Optimization of report generation through meticulous fine-tuning.
-- [x]	Developing a systematic approach to devising a report building plan.
